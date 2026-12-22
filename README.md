@@ -16,7 +16,8 @@ A cost-effective, energy-efficient, 24/7 production home-lab infrastructure desi
 | ![Hardware Setup](images/setup-hardware.jpg) | ![Dashboard Preview](images/dashboard-preview.png) |
 | *Consolidating 2x ARM STB nodes into 1x Dell Wyse 5070* | *Real-time monitoring via CasaOS & Portainer* |
 
-🎥 **Video Documentation:** [Watch the Hardware & Migration Log on YouTube](https://youtu.be/Yy9BZw6MDOo) *(Indonesian commentary showing live hardware and system migration)*
+🎥 <b>Video Documentation:</b> <a href="https://youtu.be/Yy9BZw6MDOo" target="_blank" rel="noopener noreferrer">Watch the Hardware &amp; Migration Log on YouTube</a> <i>(Indonesian commentary showing live hardware and system migration)</i>
+
 
 ---
 
@@ -31,15 +32,16 @@ All web applications are securely exposed to the internet **without opening rout
 [ Cloudflare Edge Network ]
            │
            ▼ (Outbound Encrypted Tunnel - cloudflared)
-┌──────────────────────────────────────────────────────────┐
-│  Dell Wyse 5070 (Debian Linux + Docker Engine)           │
-│                                                          │
-│  ├── 🌐 Web Portal & Academic Info System (Nginx/PHP)    │
-│  ├── 📍 TracCar Server (Self-Hosted Real-Time GPS)       │
-│  ├── 🛡️ AdGuard Home (Network-Wide DNS & Ad Blocking)    │
-│  ├── 📡 Mikhmon (MikroTik Hotspot & Billing Manager)     │
-│  └── 🐳 Portainer & Watchtower (Management & Auto-Update)│
-└──────────────────────────────────────────────────────────┘
++-------------------------------------------------------------------+
+
+|  Dell Wyse 5070 (Debian Linux + Docker Engine)                    |
+|                                                                   |
+|  +-- [WEB] Web Portal & Academic Info System (Nginx / PHP)        |
+|  +-- [GPS] TracCar Server (Self-Hosted Real-Time Tracking)        |
+|  +-- [DNS] AdGuard Home (Network-Wide DNS & Ad Blocking)          |
+|  +-- [NET] Mikhmon (MikroTik Hotspot & Billing Manager)           |
+|  +-- [OPS] Portainer & Watchtower (Management & Auto-Update)      |
++-------------------------------------------------------------------+
 ```
 
 ---
