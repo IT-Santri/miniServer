@@ -1,9 +1,9 @@
 # 🖥️ Low-Power 24/7 Home Lab & Production Mini Server
 
-![Debian](https://shields.io)
-![Docker](https://shields.io)
-![Cloudflare](https://shields.io)
-![CasaOS](https://shields.io)
+![Debian](https://img.shields.io/badge/OS-Debian%20Linux-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Docker](https://img.shields.io/badge/Container-Docker%20%26%20Portainer-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Network-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![CasaOS](https://img.shields.io/badge/Dashboard-CasaOS-00A8E8?style=for-the-badge)
 
 A cost-effective, energy-efficient, 24/7 production home-lab infrastructure designed to host educational web portals, network management tools, and self-hosted fleet GPS tracking without recurring cloud/SaaS subscription fees.
 
@@ -16,7 +16,7 @@ A cost-effective, energy-efficient, 24/7 production home-lab infrastructure desi
 | ![Hardware Setup](images/setup-hardware.jpg) | ![Dashboard Preview](images/dashboard-preview.png) |
 | *Consolidating 2x ARM STB nodes into 1x Dell Wyse 5070* | *Real-time monitoring via CasaOS & Portainer* |
 
-🎥 **Video Documentation:** [Watch the Hardware & Migration Log on YouTube](https://youtu.be) *(Indonesian commentary showing live hardware and system migration)*
+🎥 **Video Documentation:** [Watch the Hardware & Migration Log on YouTube](https://youtu.be/Yy9BZw6MDOo) *(Indonesian commentary showing live hardware and system migration)*
 
 ---
 
