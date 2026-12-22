@@ -68,6 +68,8 @@ To improve reliability, simplify maintenance, and expand memory headroom for 24/
 * **Network Operations:** Integrates MikroTik hotspot management (Mikhmon) and local DNS sinkholing (AdGuard Home) to optimize home/campus bandwidth.
 
 ---
+### 📂 Configuration Sample
+* View sample deployment stack: [`configs/docker-compose.example.yml`](configs/docker-compose.example.yml)
 
 ## 🤝 Need Similar Cost-Effective Infrastructure?
 I help small businesses, schools, and organizations build low-power 24/7 servers, deploy self-hosted TracCar GPS servers, and configure secure Cloudflare Tunnels.
