@@ -1,0 +1,38 @@
+# Example Production Stack: Self-Hosted TracCar GPS + Zero-Trust Cloudflare Tunnel
+# Note: Replace placeholder credentials and tokens before deploying.
+
+version: "3.8"
+
+services:
+  # 1. Self-Hosted Real-Time GPS Tracking Server
+  traccar:
+    image: traccar/traccar:latest
+    container_name: traccar-gps
+    restart: unless-stopped
+    ports:
+      - "8082:8082"     # Web Interface (Exposed securely via Cloudflare Tunnel)
+      - "5055:5055/tcp" # OsmAnd / Mobile GPS Client Protocol
+      - "5001:5001/tcp" # Standard GPS Hardware Tracker Protocol
+    volumes:
+      - ./traccar/logs:/opt/traccar/logs:rw
+      - ./traccar/data:/opt/traccar/data:rw
+      - ./traccar/traccar.xml:/opt/traccar/conf/traccar.xml:ro
+    networks:
+      - homelab_net
+
+  # 2. Zero-Trust Outbound Tunnel (No Open Router Ports Required)
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflare-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=YOUR_CLOUDFLARE_TUNNEL_TOKEN_HERE
+    depends_on:
+      - traccar
+    networks:
+      - homelab_net
+
+networks:
+  homelab_net:
+    driver: bridge
